@@ -42,9 +42,9 @@ Critério 2: Cada aluno só pode ter no máximo 3 livros emprestados.
 
 ### Estória 5 - Consulta ao acervo
 
-Como um [Usuário]  
+Como um [Gestor da bilioteca, funcionário, aluno]  
 Eu preciso [consultar um livro]  
-Para que eu possa [garantir que o acervo de livros seja consultado]  
+Para que eu possa [verificar a disponibilidade de um livro]  
   
 **Critérios de aceitação**  
-Critério 1: Para que o acervo seja consultado é necessário que sejam informados: código do livro. 
+Critério 1: Para que o acervo seja consultado é necessário que sejam informados: código do livro ou nome do livro. 
