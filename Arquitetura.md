@@ -5,3 +5,7 @@
 ###Diagrama de Classes###
 
 ![](http://i.imgur.com/3MllMuv.png)
+
+###Diagrama de Componentes###
+
+![](http://i.imgur.com/mIwThBW.png)
