@@ -4,6 +4,7 @@
 
 ###Diagrama de Classes###
 
+refatorar
 ![](http://i.imgur.com/3MllMuv.png)
 
 ###Diagrama de Componentes###
