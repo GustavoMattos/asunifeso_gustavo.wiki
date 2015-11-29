@@ -4,8 +4,8 @@
 
 ###Diagrama de Classes###
 
-http://i.imgur.com/LnXDZDN.png
+![](http://i.imgur.com/LnXDZDN.png)
 
 ###Diagrama de Componentes###
 
-http://i.imgur.com/d6nFos7.png
+![](http://i.imgur.com/d6nFos7.png)
